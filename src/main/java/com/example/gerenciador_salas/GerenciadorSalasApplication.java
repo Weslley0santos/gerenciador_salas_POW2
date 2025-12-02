@@ -25,7 +25,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 // --- FIM DAS ANOTAÇÕES ---
 
 @SpringBootApplication
-public class GerenciadorSalasApplication {
+public class GerenciadorSalasApplication{
 
     public static void main(String[] args) {
         SpringApplication.run(GerenciadorSalasApplication.class, args);
