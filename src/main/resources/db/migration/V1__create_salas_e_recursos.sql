@@ -1,4 +1,4 @@
--- Tabela de Salas (baseada na sua entidade Sala.java)
+-- Tabela de Salas (baseada na sua entidade SalaService.java)
 CREATE TABLE salas (
                        id BIGSERIAL PRIMARY KEY,
                        nome VARCHAR(100) NOT NULL UNIQUE,
